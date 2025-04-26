@@ -1,8 +1,7 @@
 # F. API Documentation
 
 ## Purpose
-This section documents the external Web APIs (The Movie Database - TMDB) and cloud functions used by the app. It includes the endpoints, request methods, data formats, and authentication requirements.
-
+This section documents the external Web APIs (The Movie Database - TMDB) and cloud functions used by the app
 ---
 
 ## API Endpoints
