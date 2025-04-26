@@ -175,7 +175,7 @@ This section documents the external Web APIs (The Movie Database - TMDB) and clo
 - **Method:** OAuth 2.0 Bearer Token (Static Token)
 - **Header:** `Authorization: Bearer [Access Token]`
 - **Token Management:**  
-  The API token is hard-coded for this app and must be securely stored in a serverless function or secure backend environment. The token should **never** be exposed publicly in frontend code.
+  The API token is hard-coded for this app which is not very secure, but there is no token cost so this exposure is not very dangerous
 
 - **AI Authentication:**
   Managed through Firebase Authentication integration with Vertex AI; no direct API key exposure.
