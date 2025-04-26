@@ -97,12 +97,54 @@ This section documents the external Web APIs (The Movie Database - TMDB) and clo
 
 ---
 
+## Cloud Functions
+
+### Movie Recommender AI Agent
+
+**Agent Name:** `movieRecommender`
+
+**Provider:** Google (Gemini 2.0 Flash via Vertex AI in Firebase)
+
+**Purpose:** AI assistant named Poppy that recommends movies and TV shows based on a user’s watchlist and/or a textual query. Responds exclusively in JSON format.
+
+**Request Type:** Text
+
+**Response Type:** JSON
+
+**System Message Behavior:**
+- Only valid JSON output.
+- No explanations, markdown, or plain text.
+- Fields include:
+```json
+{
+  "display_text": "A short message to display to the user",
+  "recommendations_movies": [
+    {
+      "name": "Movie Title",
+      "release_date": "YYYY"
+    }
+  ],
+  "recommendations_tv": [
+    {
+      "name": "TV Show Title",
+      "release_date": "YYYY"
+    }
+  ]
+}
+```
+- Must ensure realistic recommendations with correct release dates.
+- Takes into account both user-provided text input and watchlists.
+
+**Authentication:** Handled automatically via Firebase Authentication and Vertex AI integration.
+
+---
+
 ## Request and Response Formats
 
 ### Headers (for all API requests)
 ```json
 {
-  "Authorization": "Bearer [API KEY]",
+  "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzMDM2M2MyZGQ5YWM2ZWIyZmE1OTJmOTM0N2M2MThhNiIsIm5iZiI6MTc0MTAzMTMyNS40MzI5OTk4LCJzdWIiOiI2N2M2MDc5ZGVjZTAxY2VkYTFlNzg0MmMiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.3BdxHwV7uPlrvMrJuTa25YtfNwaP4zzUfJLJP6EQOmg",
   "Accept": "application/json"
 }
 ```
@@ -136,4 +178,5 @@ This section documents the external Web APIs (The Movie Database - TMDB) and clo
 - **Token Management:**  
   The API token is hard-coded for this app and must be securely stored in a serverless function or secure backend environment. The token should **never** be exposed publicly in frontend code.
 
----
+- **AI Authentication:**
+  Managed through Firebase Authentication integration with Vertex AI; no direct API key exposure.
