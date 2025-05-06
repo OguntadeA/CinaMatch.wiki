@@ -1,5 +1,5 @@
 
-**CinaMatch**
+#CinaMatch
 
 ### **Purpose**
 CinaMatch is a movie and TV show recommendation app designed to help users easily discover, organize, and share content they love. The primary objective is to provide AI-powered, personalized recommendations based on user preferences, watchlists, and mood, while supporting seamless watchlist sharing with friends.
