@@ -9,13 +9,20 @@ This section details the architecture of the CinaMatch app, including its fronte
 
 Below is a visual storyboard from FlutterFlow showing the complete app architecture and navigation between frontend components:
 
-> ![CinaMatch Architecture - Part 1](![(/assets/Screenshot%202025-05-05%20at%2010.00.09%E2%80%AFPM.png)])
+> ![CinaMatch Architecture - Part 1]()
+<img width="1323" alt="Screenshot 2025-05-05 at 11 31 06 PM" src="https://github.com/user-attachments/assets/3171059c-d422-4e30-abb4-f8d33ef760bc" />
+
+
 > *Storyboard of core login, dashboard, watchlist, and movie detail flows.*
 
-> ![CinaMatch Architecture - Part 2](../assets/Screenshot%202025-05-05%20at%2010.00.19%E2%80%AFPM.png)
+> ![CinaMatch Architecture - Part 2]()
+<img width="1321" alt="Screenshot 2025-05-05 at 11 31 22 PM" src="https://github.com/user-attachments/assets/f339eac4-68a5-4be2-ac69-8988013639a3" />
+
 > *Storyboard including AI recommendation logic, streaming info, and dynamic modals.*
 
-> ![CinaMatch Architecture - Part 3](../assets/Screenshot%202025-05-05%20at%2010.00.24%E2%80%AFPM.png)
+> ![CinaMatch Architecture - Part 3]()
+<img width="1319" alt="Screenshot 2025-05-05 at 11 31 33 PM" src="https://github.com/user-attachments/assets/17d3b4b8-80e1-42ca-81f1-ca28d13acf12" />
+
 > *Final portion of app structure showing feedback forms and additional modals.*
 
 ---
@@ -57,21 +64,6 @@ The app is integrated with the following backend services:
 
 ### **Purpose**
 This section describes how users interact with the app — from authentication and browsing content to creating watchlists and getting AI-powered recommendations.
-
----
-
-### 🧾 Wireframes
-
-The following screenshots from FlutterFlow Storyboard mode represent wireframe-equivalent visualizations of the app’s design and layout:
-
-> ![Wireframe 1](../assets/Screenshot%202025-05-05%20at%2010.00.09%E2%80%AFPM.png)  
-> *Login → Dashboard → Search → Watchlist → Movie Details*
-
-> ![Wireframe 2](../assets/Screenshot%202025-05-05%20at%2010.00.19%E2%80%AFPM.png)  
-> *AI Recommendation Flow, Watchlist Sharing, Popups*
-
-> ![Wireframe 3](../assets/Screenshot%202025-05-05%20at%2010.00.24%E2%80%AFPM.png)  
-> *User feedback, delete watchlist, create watchlist*
 
 ---
 
