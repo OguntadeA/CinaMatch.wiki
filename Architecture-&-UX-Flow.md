@@ -9,7 +9,7 @@ This section details the architecture of the CinaMatch app, including its fronte
 
 Below is a visual storyboard from FlutterFlow showing the complete app architecture and navigation between frontend components:
 
-> ![CinaMatch Architecture - Part 1](../assets/Screenshot%202025-05-05%20at%2010.00.09%E2%80%AFPM.png)
+> ![CinaMatch Architecture - Part 1](![](/assets/Screenshot%202025-05-05%20at%2010.00.09%E2%80%AFPM.png))
 > *Storyboard of core login, dashboard, watchlist, and movie detail flows.*
 
 > ![CinaMatch Architecture - Part 2](../assets/Screenshot%202025-05-05%20at%2010.00.19%E2%80%AFPM.png)
